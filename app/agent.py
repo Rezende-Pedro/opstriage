@@ -1,0 +1,1 @@
+# Aqui vamos implementar o loop do agente com ferramentas reais
